@@ -2,7 +2,8 @@
 SilverShop submodule that provides product model management under ProductCategory pages
 
 [![CI](https://github.com/AntonyThorpe/silvershop-productmodel/actions/workflows/ci.yml/badge.svg)](https://github.com/AntonyThorpe/silvershop-productmodel/actions/workflows/ci.yml)
-[![Latest Stable Version](https://poser.pugx.org/antonythorpe/silvershop-productmodel/v/stable)](https://packagist.org/packages/antonythorpe/silvershop-productmodel)
+[![Latest Version](https://poser.pugx.org/antonythorpe/silvershop-productmodel/v/stable)](https://packagist.org/packages/antonythorpe/silvershop-productmodel)
+![PHPStan Level 5](https://img.shields.io/badge/phpstan%20level-5%20of%209-greenishyellow?style=flat-square&logo=php)
 [![Total Downloads](https://poser.pugx.org/antonythorpe/silvershop-productmodel/downloads)](https://packagist.org/packages/antonythorpe/silvershop-productmodel)
 [![License](https://poser.pugx.org/antonythorpe/silvershop-productmodel/license)](https://packagist.org/packages/antonythorpe/silvershop-productmodel)
 
@@ -11,10 +12,10 @@ SilverShop submodule that provides product model management under ProductCategor
 * Localisation options available.
 
 ## Use Case
-For those who wish to use a dropdown to pick the Model of a Product
+For those who wish to use a dropdown to pick the Model of a Product.
 
 ## How it works
-Extends the Product and Product Category classes
+Extends the `Product` and `ProductCategory` classes.  Adds a `ProductModel` class.
 
 ## Requirements
 * [SilverShop (a Silverstripe module)](https://github.com/silvershop/silvershop-core)

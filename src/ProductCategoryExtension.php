@@ -70,11 +70,11 @@ class ProductCategoryExtension extends Extension
      */
     public function getGroupedProductsByModel()
     {
-        $dataList = $this->getOwner()->ProductsShowable();
+        $ssList = $this->getOwner()->ProductsShowable();
         $arrayList = ArrayList::create();
 
         foreach ($this->getOwner()->ProductModels()->sort('Sort') as $hasManyList) {
-            foreach ($dataList as $product) {
+            foreach ($ssList as $product) {
                 if ($product->Model == $hasManyList->Title) {
                     $arrayList->push($product);
                 }

@@ -11,7 +11,7 @@ Loop over `$GroupedProductsByModel`.  Example below:
 <% if $ProductModels %>
     <% loop $GroupedProductsByModel.GroupedBy(Model) %>
         <% loop $Children.Filter('AllowPurchase', '1') %>
-            <% if $First %>
+            <% if $IsFirst %>
                 <div class="model-title">
                     <h2>$Model<% if $ModelDescription %> - $ModelDescription<% end_if %></h2>
                 </div>
