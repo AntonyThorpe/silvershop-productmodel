@@ -20,6 +20,11 @@
         "phpunit/phpunit": "^11.3",
         "squizlabs/php_codesniffer": "^4"
     },
+    "config": {
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    },
     "autoload": {
         "psr-4": {
             "AntonyThorpe\\SilverShopProductModel\\": "src/"

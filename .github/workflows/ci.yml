@@ -13,8 +13,7 @@ jobs:
     with:
       composer_require_extra:
         phpunit/phpunit:^11.3
-        moneyphp/money:^4.6.0
-        silvershop/core:^6.3.0
+        silvershop/core:^6.1.0
 
   phpstan:
     name: PHPStan Static Analysis
@@ -29,6 +28,8 @@ jobs:
           tools: composer:v2
       - name: Install Dependencies
         run: |
+          composer config allow-plugins.silverstripe/vendor-plugin true
+          composer config allow-plugins.composer/installers true
           composer require --dev cambis/silverstan --no-update
           composer update --no-interaction --prefer-dist
       - name: Run PHPStan
